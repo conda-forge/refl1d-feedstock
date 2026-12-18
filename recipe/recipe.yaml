@@ -1,6 +1,6 @@
 context:
   name: refl1d
-  version: "1.0.1"
+  version: "1.0.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/refl1d-${{ version }}.tar.gz
-  sha256: c1ed97fa9a81fee530a336cc742e90fdda1fe362bc049b9b586aef7d93c754b3
+  sha256: c0756d34bbcdfafd9ca9f9b0191e8a3f1845fe35813b83af896e95aa82feef20
 
 build:
   number: 0
